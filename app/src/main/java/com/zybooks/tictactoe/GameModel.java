@@ -1,4 +1,5 @@
-package com.zybooks.peerproject2;
+package com.zybooks.tictactoe;
+
 
 public class GameModel {
     private char[] board;
